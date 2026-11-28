@@ -37,3 +37,6 @@ Above is the happy path. The production checklist: The details below apply to Me
 
 **Is there an SDK I should install first?**  
 No. `src/infrai_client.ts` reaches `captcha.verify` over plain HTTP, which is why the whole setup is `npx tsx` plus one environment variable. For a creator auth example that is the entire dependency story.
+
+**Can I drop this into an existing project?**  
+That is the intent: `src/infrai_client.ts` plus ordinary functions around `captcha.verify`. Copy it in and keep your own error handling.
